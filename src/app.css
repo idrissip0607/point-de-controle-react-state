@@ -1,0 +1,12 @@
+.App {
+  text-align: center;
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+img {
+  border-radius: 8px;
+  width: 150px;
+  height: 150px;
+  margin-bottom: 10px;
+}
